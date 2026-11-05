@@ -2231,7 +2231,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2242,7 +2242,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2253,7 +2253,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2264,7 +2264,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2275,7 +2275,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2286,7 +2286,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2297,7 +2297,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2308,7 +2308,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2319,7 +2319,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2330,7 +2330,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "1480_pdf"
     },
@@ -2720,7 +2720,7 @@
       "lote": "1480_pdf"
     }
   ],
-  "atualizadoEm": "2026-10-16T16:39:09.952Z",
+  "atualizadoEm": "2026-11-05T18:42:20.426Z",
   "lotesTempo": {
     "2980_pdf": {
       "tempoSegundos": 23,
@@ -2744,7 +2744,7 @@
     },
     "1480_pdf": {
       "tempoSegundos": 0,
-      "ultimaAtualizacao": "2026-09-01T21:08:05.528Z",
+      "ultimaAtualizacao": "2026-11-05T18:42:19.554Z",
       "status": "pausado"
     }
   },
@@ -2764,6 +2764,10 @@
     "2980_pdf": {
       "status": "Em Estudo",
       "atualizadoEm": "2026-10-16T16:39:08.828Z"
+    },
+    "1480_pdf": {
+      "status": "Em Estudo",
+      "atualizadoEm": "2026-11-05T18:42:19.554Z"
     }
   }
 }
