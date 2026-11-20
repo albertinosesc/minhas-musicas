@@ -42,7 +42,7 @@
       "F#5"
     ]
   },
-  "atualizadoEm": "2026-09-28T23:53:12.261Z",
+  "atualizadoEm": "2026-11-20T21:19:07.769Z",
   "exercicios": [
     {
       "nome": "Eu sei tocar",
@@ -614,12 +614,12 @@
         },
         {
           "tom": "A3",
-          "concluido": false,
+          "concluido": true,
           "nulo": false
         },
         {
           "tom": "A#3",
-          "concluido": false,
+          "concluido": true,
           "nulo": false
         },
         {
