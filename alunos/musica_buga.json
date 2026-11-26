@@ -966,7 +966,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "7019_pdf"
     },
@@ -977,7 +977,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "7019_pdf"
     },
@@ -988,7 +988,7 @@
       "composer": "",
       "pdfUrl": "",
       "abcFile": "",
-      "status": "Em Estudo",
+      "status": "Concluída",
       "obs": "",
       "lote": "7019_pdf"
     },
@@ -2720,7 +2720,7 @@
       "lote": "1480_pdf"
     }
   ],
-  "atualizadoEm": "2026-11-15T01:48:30.960Z",
+  "atualizadoEm": "2026-11-26T21:18:04.334Z",
   "lotesTempo": {
     "2980_pdf": {
       "tempoSegundos": 23,
@@ -2739,7 +2739,7 @@
     },
     "7019_pdf": {
       "tempoSegundos": 0,
-      "ultimaAtualizacao": "2026-11-15T01:48:30.446Z",
+      "ultimaAtualizacao": "2026-11-26T21:18:03.808Z",
       "status": "pausado"
     },
     "1480_pdf": {
@@ -2759,7 +2759,7 @@
     },
     "7019_pdf": {
       "status": "Em Estudo",
-      "atualizadoEm": "2026-11-15T01:48:30.446Z"
+      "atualizadoEm": "2026-11-26T21:18:03.808Z"
     },
     "2980_pdf": {
       "status": "Em Estudo",
